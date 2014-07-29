@@ -1,4 +1,4 @@
-This repository is where our fork for Prestashop is located. We share are core changes to Prestashop, but we also need to avoid sending pull requests to the core devs that contain our modules, etc. The solution to this is we have added two branches `beta` and `stable` which contain proprietary modules, whereas the default branch like `1.6` does not contain the proprietary modules.
+This repository is where our fork for Prestashop is located. We share all core changes to Prestashop, but we also need to avoid sending pull requests to the core devs that contain our modules, etc. The solution to this is we have added two branches `beta` and `stable` which contain proprietary modules, whereas the default branch like `1.6` does not contain the proprietary modules.
 
 
 * `beta` or within specific branches is where features begin development
