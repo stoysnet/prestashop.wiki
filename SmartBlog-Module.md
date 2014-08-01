@@ -4,15 +4,15 @@ http://smartdatasoft.com/doc/ps/smartblog/
 
 List of modules to support the blogging
 
-smartblog.zip
-smartblogaddthisbutton.zip
-smartblogarchive.zip
-smartblogcategories.zip
-smartblogfeed.zip
-smartbloghomelatestnews.zip
-smartbloglatestcomments.zip
-smartblogpopularposts.zip
-smartblogrecentposts.zip
-smartblogrelatedposts.zip
+1. smartblog.zip
+1. smartblogaddthisbutton.zip
+1. smartblogarchive.zip
+1. smartblogcategories.zip
+1. smartblogfeed.zip
+1. smartbloghomelatestnews.zip
+1. smartbloglatestcomments.zip
+1. smartblogpopularposts.zip
+1. smartblogrecentposts.zip
+1. smartblogrelatedposts.zip
 smartblogsearch.zip
 smartblogtag.zip
