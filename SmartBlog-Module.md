@@ -14,5 +14,5 @@ List of modules to support the blogging
 1. smartblogpopularposts.zip
 1. smartblogrecentposts.zip
 1. smartblogrelatedposts.zip
-smartblogsearch.zip
-smartblogtag.zip
+1. smartblogsearch.zip
+1. smartblogtag.zip
