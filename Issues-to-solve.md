@@ -4,4 +4,6 @@ On this page you will find a list of issue that we need to come up with solution
 
 - [ ] Multiple select features - Need to have the ability to support multiple features i.e. Ages, Fundamentals, Gender, Hazards, etc...
 
+- [ ] "Recommended Modules" remove from menu. 
+
 
