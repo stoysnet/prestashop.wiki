@@ -6,4 +6,6 @@ On this page you will find a list of issue that we need to come up with solution
 
 - [ ] "Recommended Modules" remove from menu. 
 
+- [ ] Change Avatar method on the employees account page/setup
+
 
