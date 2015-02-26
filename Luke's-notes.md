@@ -37,12 +37,12 @@ Best long run plan
 	keep them up to date automatically
 - Automate these steps via a command-and-control software
 	(like the 'stn' and 'push' software on the current plesk server)
-### Pros ###
+### Pros
 - Highly controllable
 - Easily maintained
 - Highly customizable
 - Base software will track the public code as closely as possible
-### Cons ###
+### Cons
 - Control apparatus may be opaque until time for refinement is available
 - Time until things are functioning smoothly may be longer than a short
 	run plan
@@ -57,9 +57,9 @@ Best short run plan
 	modifications are
 - Command and control software basically just has two functions
 	clone, and update
-### Pros ###
+### Pros
 - Not as time consuming
-### Cons ###
+### Cons
 - Not as flexible
 - Costly to maintain fork
 - Core modifications that are out of step with the public core will 
