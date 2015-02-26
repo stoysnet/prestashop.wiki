@@ -10,14 +10,11 @@ Questions to ask:
 	- That was the idea or something like newsite that has the default
 	stuff already in place.
 
-- Are you planning on selling the modules to people who are not on your
-- platform?
+- Are you planning on selling the modules to people who are not on your platform?
 	- Some modules yes. But the STN model will still be hosting the site
 	as well as support.
 
-- For right now automating installation of a new site complete with a 
-- standard template and a custom modules is the big draw though,
-- correct?
+- For right now automating installation of a new site complete with a standard template and a custom modules is the big draw though, correct?
 	- Yes and being able push updates to them. Much like 1.0
 	After that is figured out then we look at the modules necessary for
 	our members and then add them in and push.
