@@ -52,7 +52,7 @@ Best long run plan
 	run plan
 
 ===================
-Best short run plan
+Shortest run plan
 ===================
 - STN core modifications are applied to a forked version of PrestaShop
 - STN template as an installable, does not track a versioned template
