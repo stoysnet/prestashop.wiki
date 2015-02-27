@@ -17,3 +17,5 @@ tar -xzf stnps-new.tgz stnps
 rmdir stnps
 
 ```
+
+The tarball this creates would be used to create a Plesk addon that installs a new site, utilizing Plesk managed details where possible.
