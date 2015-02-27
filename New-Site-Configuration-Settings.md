@@ -1,6 +1,6 @@
 ## Email    
 Global site email configuration: ADVANCED PARAMETERS > E-mail   
-This is where you will need to enter a true email account and it's login credentials. The site will use this email account to send emails. This will then be part of that email accounts send history. We should make this a requirement on clients. Even if their email is not our server (i.e. comcast, yahoo, hotmail)
+This is where you will need to enter a true email account and it's login credentials. The site will use this email account to send emails. This will then be part of that email accounts send history. We should make this a requirement on clients. Even if their email is not our server (i.e. comcast, yahoo, hotmail). I don't know how realistic this is but it should would be nice. This is set in the 
 
 ![](http://i.imgur.com/KagtE13.png)
 
@@ -25,3 +25,6 @@ The logo for the site as well as the emails, receipts and mobile devices need to
 
 ## Contacts 
 Need to add the contact information for the store and set them as the default. Also have webmaster contact for consumers to report issues with the site to us so we can be proactive on behalf of the store owner. 
+
+## User Account
+Need to create an account for the store owner. 
